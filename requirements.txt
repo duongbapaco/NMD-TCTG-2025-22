@@ -5,3 +5,11 @@ pandas
 openpyxl
 xlsxwriter
 rapidfuzz
+
+streamlit
+opencv-python-headless
+pytesseract
+Pillow
+easyocr
+numpy
+
